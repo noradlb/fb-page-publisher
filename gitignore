@@ -1,0 +1,15 @@
+# بيانات الدخول — لا تُرفع أبدًا
+config.json
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# أنظمة التشغيل والمحررات
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
